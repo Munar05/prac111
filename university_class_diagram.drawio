@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="University Class Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Класс Пользователь -->
+        <mxCell id="user" value="User" style="swimlane;fillColor=#cfe2f3;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="userProps" value="+ Id: int
++ Name: string
++ Email: string" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="user">
+          <mxGeometry x="0" y="25" width="160" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="userMethods" value="+ Login()
++ Logout()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="user">
+          <mxGeometry x="0" y="70" width="160" height="25" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Студент -->
+        <mxCell id="student" value="Student" style="swimlane;fillColor=#d9ead3;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="250" y="50" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="studentProps" value="+ StudentId: int
++ Courses: List<Course>" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="student">
+          <mxGeometry x="0" y="25" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="studentMethods" value="+ RegisterCourse()
++ ViewGrades()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="student">
+          <mxGeometry x="0" y="65" width="160" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Преподаватель -->
+        <mxCell id="teacher" value="Teacher" style="swimlane;fillColor=#ffe599;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="450" y="50" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="teacherProps" value="+ EmployeeId: int
++ Courses: List<Course>
++ Position: string" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="teacher">
+          <mxGeometry x="0" y="25" width="160" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="teacherMethods" value="+ ConductClass()
++ AssignGrades()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="teacher">
+          <mxGeometry x="0" y="70" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Администратор -->
+        <mxCell id="admin" value="Admin" style="swimlane;fillColor=#f4cccc;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="650" y="50" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="adminProps" value="+ AdminId: int" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="admin">
+          <mxGeometry x="0" y="25" width="160" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="adminMethods" value="+ ManageDepartments()
++ ManageUsers()
++ ManageCourses()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="admin">
+          <mxGeometry x="0" y="45" width="160" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Университет -->
+        <mxCell id="university" value="University" style="swimlane;fillColor=#d9d2e9;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="universityProps" value="+ Name: string
++ Address: string
++ Faculties: List<Faculty>" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="university">
+          <mxGeometry x="0" y="20" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="universityMethods" value="+ AddFaculty()
++ RemoveFaculty()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="university">
+          <mxGeometry x="0" y="60" width="160" height="15" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Факультет -->
+        <mxCell id="faculty" value="Faculty" style="swimlane;fillColor=#cfe2f3;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="250" y="200" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="facultyProps" value="+ Name: string
++ Departments: List<Department>" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="faculty">
+          <mxGeometry x="0" y="20" width="160" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="facultyMethods" value="+ AddDepartment()
++ RemoveDepartment()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="faculty">
+          <mxGeometry x="0" y="55" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Кафедра -->
+        <mxCell id="department" value="Department" style="swimlane;fillColor=#d9ead3;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="450" y="200" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="departmentProps" value="+ Name: string
++ Teachers: List<Teacher>
++ Courses: List<Course>" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="department">
+          <mxGeometry x="0" y="20" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="departmentMethods" value="+ AddTeacher()
++ RemoveTeacher()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="department">
+          <mxGeometry x="0" y="60" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Курс -->
+        <mxCell id="course" value="Course" style="swimlane;fillColor=#ffe599;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="250" y="350" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="courseProps" value="+ Name: string
++ Department: Department
++ Students: List<Student>
++ Schedule: Schedule" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="course">
+          <mxGeometry x="0" y="20" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="courseMethods" value="+ AddStudent()
++ RemoveStudent()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="course">
+          <mxGeometry x="0" y="60" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Расписание -->
+        <mxCell id="schedule" value="Schedule" style="swimlane;fillColor=#f4cccc;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="450" y="350" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="scheduleProps" value="+ Date: DateTime
++ Time: string
++ Room: string" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="schedule">
+          <mxGeometry x="0" y="20" width="160" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="scheduleMethods" value="+ CreateSchedule()
++ UpdateSchedule()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="schedule">
+          <mxGeometry x="0" y="50" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Класс Экзамен -->
+        <mxCell id="exam" value="Exam" style="swimlane;fillColor=#d9d2e9;rounded=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="650" y="350" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="examProps" value="+ Course: Course
++ Date: DateTime
++ Grades: List<Grade>" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="exam">
+          <mxGeometry x="0" y="20" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="examMethods" value="+ ScheduleExam()
++ AssignGrade()" style="text;html=1;align=left;verticalAlign=top" vertex="1" parent="exam">
+          <mxGeometry x="0" y="60" width="160" height="10" as="geometry"/>
+        </mxCell>
+
+        <!-- Связи -->
+        <mxCell id="inheritStudent" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;dashed=1" edge="1" source="student" target="user" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="inheritTeacher" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;dashed=1" edge="1" source="teacher" target="user" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="uniFaculty" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="university" target="faculty" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="facultyDept" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="faculty" target="department" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="deptTeacher" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="department" target="teacher" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="deptCourse" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="department" target="course" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="courseStudent" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="course" target="student" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="courseSchedule" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="course" target="schedule" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="examCourse" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1" edge="1" source="exam" target="course" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
